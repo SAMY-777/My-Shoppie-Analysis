@@ -1,0 +1,201 @@
+{
+  "name": "MyShoppieNeon",
+  "dataColors": [
+    "#22D3EE",
+    "#8B5CF6",
+    "#EC4899",
+    "#F59E0B",
+    "#34D399",
+    "#3B82F6",
+    "#FB7185",
+    "#A3E635"
+  ],
+  "background": "#11142E",
+  "foreground": "#EEF2FF",
+  "tableAccent": "#8B5CF6",
+  "good": "#34D399",
+  "neutral": "#FBBF24",
+  "bad": "#FB7185",
+  "maximum": "#22D3EE",
+  "center": "#8B5CF6",
+  "minimum": "#312E81",
+  "textClasses": {
+    "label": {
+      "color": "#A9B4DA",
+      "fontFace": "Segoe UI",
+      "fontSize": 9
+    },
+    "callout": {
+      "color": "#FFFFFF",
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 26
+    },
+    "title": {
+      "color": "#EEF2FF",
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 11
+    },
+    "header": {
+      "color": "#EEF2FF",
+      "fontFace": "Segoe UI Semibold"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": false
+          }
+        ],
+        "border": [
+          {
+            "show": false
+          }
+        ],
+        "title": [
+          {
+            "show": false,
+            "fontColor": {
+              "solid": {
+                "color": "#EEF2FF"
+              }
+            }
+          }
+        ],
+        "visualHeader": [
+          {
+            "background": {
+              "solid": {
+                "color": "#1B1F45"
+              }
+            },
+            "foreground": {
+              "solid": {
+                "color": "#EEF2FF"
+              }
+            },
+            "border": {
+              "solid": {
+                "color": "#1B1F45"
+              }
+            }
+          }
+        ],
+        "legend": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#A9B4DA"
+              }
+            },
+            "fontSize": 8
+          }
+        ],
+        "categoryAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#A9B4DA"
+              }
+            },
+            "showAxisTitle": false,
+            "gridlineShow": false,
+            "fontSize": 8
+          }
+        ],
+        "valueAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#A9B4DA"
+              }
+            },
+            "showAxisTitle": false,
+            "gridlineColor": {
+              "solid": {
+                "color": "#2A2F55"
+              }
+            },
+            "fontSize": 8
+          }
+        ],
+        "visualTooltip": [
+          {
+            "type": "Default",
+            "background": {
+              "solid": {
+                "color": "#1B1F45"
+              }
+            },
+            "titleFontColor": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "valueFontColor": {
+              "solid": {
+                "color": "#22D3EE"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#080B20"
+              }
+            }
+          }
+        ],
+        "outspacePane": [
+          {
+            "backgroundColor": {
+              "solid": {
+                "color": "#11142E"
+              }
+            },
+            "foregroundColor": {
+              "solid": {
+                "color": "#EEF2FF"
+              }
+            }
+          }
+        ],
+        "filterCard": [
+          {
+            "$id": "Applied",
+            "backgroundColor": {
+              "solid": {
+                "color": "#1B1F45"
+              }
+            },
+            "foregroundColor": {
+              "solid": {
+                "color": "#EEF2FF"
+              }
+            }
+          },
+          {
+            "$id": "Available",
+            "backgroundColor": {
+              "solid": {
+                "color": "#161A3B"
+              }
+            },
+            "foregroundColor": {
+              "solid": {
+                "color": "#EEF2FF"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}
